@@ -1,5 +1,6 @@
 // Copyright (C) 2026 @nightcodex7
 // Copyright (C) 2025-2026 cogwheel0
+// Modified 2026-12-12 to register the private Passwall2 module.
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 import 'package:flutter/material.dart';
@@ -20,6 +21,7 @@ import 'diagnostics/diagnostics_module.dart';
 import 'sqm/sqm_module.dart';
 import 'bandwidth_monitor/bandwidth_monitor_module.dart';
 import 'adguard_home/adguard_home_module.dart';
+import 'passwall2/passwall2_module.dart';
 import 'advanced_reboot/advanced_reboot_module.dart';
 import 'log_viewer/log_viewer_module.dart';
 import 'ssh_console/ssh_console_module.dart';
@@ -174,6 +176,7 @@ void registerBuiltInModules() {
     DhcpDnsModule(),
     ServicesSystemModule(),
     VpnConnectivityModule(),
+    Passwall2Module(),
     PackageManagerModule(),
     SystemBackupUpgradeModule(),
     ParentalControlsModule(),
